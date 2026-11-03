@@ -72,7 +72,7 @@ audio::/media/audio/1000/yanzoro_benoorollah.mp3[controls]
 «اوست اوّل و آخر و ظاهر و باطن، و او به هر چيزى داناست.»
 ....
 
-== هرکس سرنوشت خودش رو در این لحظه خودش تعیین میکنه
+== هرکس سرنوشت خودش رو در این لحظه خودش تعیین می‌کنه
 
 audio::/media/audio/1000/har_kas_sarneveshte_khodesh_ro_dar_in_lahze_khodesh_taeen_mikone.mp3[controls]
 

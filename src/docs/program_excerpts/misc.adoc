@@ -3,6 +3,18 @@
 :toc-title!:
 :nofooter:
 
+== ما و خدا یکی هستیم
+
+audio::/media/audio/misc/ma_va_khoda_yeki_hastim.mp3[controls]
+
+== کی من داریم
+
+audio::/media/audio/misc/key_man_darim.mp3[controls]
+
+== منم که دستم رو دراز می‌کنم
+
+audio::/media/audio/misc/manam_ke_dastam_ro_deraz_mikonam.mp3[controls]
+
 == اصل ما بی کرانیه
 
 audio::/media/audio/misc/asle_ma_bi_karaniye.mp3[controls]
@@ -10,6 +22,10 @@ audio::/media/audio/misc/asle_ma_bi_karaniye.mp3[controls]
 == زندگی ما الان کامله
 
 audio::/media/audio/misc/zendegi_ma_alan_kamele.mp3[controls]
+
+== خوشبختی و شاد بودن حق ماست
+
+audio::/media/audio/misc/khoshbakhti_va_shad_boodan_haghe_mast.mp3[controls]
 
 == ما دیگران رو نمی‌تونیم عوض کنیم
 

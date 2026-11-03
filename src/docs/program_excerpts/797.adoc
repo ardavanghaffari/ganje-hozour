@@ -228,6 +228,14 @@ audio::/media/audio/797/adami_ra_dar_ranj_o_mehnat_biafaride_im.mp3[controls]
 و تو چه دانى كه گذرگاه سخت چيست؟
 ....
 
+== زور نزنید، فقط ذهنتون رو تماشا کنید
+
+audio::/media/audio/797/zoor_nazanid_faghat_zehnetoon_ro_tamasha_konid.mp3[controls]
+
+== ما ذهنی
+
+audio::/media/audio/797/ma_zehni.mp3[controls]
+
 == بر صدف آید ضرر نی بر گوهر
 
 audio::/media/audio/797/bar_sadaf_ayad_zarar_ney_bar_gohar.mp3[controls]

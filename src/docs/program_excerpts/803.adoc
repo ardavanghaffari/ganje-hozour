@@ -3,7 +3,7 @@
 :toc-title!:
 :nofooter:
 
-== خدا به مرکز همانیده حمله میکنه
+== خدا به مرکز همانیده حمله می‌کنه
 
 audio::/media/audio/803/khoda_be_markaze_hamanide_hamle_mikone.mp3[controls]
 
