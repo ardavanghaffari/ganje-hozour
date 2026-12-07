@@ -3,7 +3,8 @@
 
 [.custom-toc]
 --
-* xref:program_excerpts.html[گزیده برنامه‌های گنج حضور]
-* xref:book_excerpts.html[گزیده کتاب‌ها]
-* xref:poems.html[گزیده اشعار]
+* xref:program_excerpts.html[برنامه‌های گنج حضور]
+* xref:quran_verses.html[آیات قرآن]
+* xref:book_excerpts.html[کتاب‌ها]
+* xref:poems.html[اشعار]
 --

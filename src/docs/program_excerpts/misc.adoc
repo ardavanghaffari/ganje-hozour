@@ -27,6 +27,10 @@ audio::/media/audio/misc/zendegi_ma_alan_kamele.mp3[controls]
 
 audio::/media/audio/misc/khoshbakhti_va_shad_boodan_haghe_mast.mp3[controls]
 
+== فکرها آفلند
+
+audio::/media/audio/misc/fekrha_afeland.mp3[controls]
+
 == ما دیگران رو نمی‌تونیم عوض کنیم
 
 audio::/media/audio/misc/ma_digaran_ro_nemitoonim_avaz_konim.mp3[controls]
